@@ -16,13 +16,11 @@ import net.labymod.api.client.gui.mouse.MutableMouse;
 import net.labymod.api.client.gui.screen.ScreenWrapper;
 import net.labymod.api.client.gui.window.Window;
 import net.labymod.api.configuration.settings.Setting;
-import net.labymod.api.models.Implements;
+import net.labymod.api.service.annotation.AutoService;
 import net.labymod.api.util.reflection.Reflection;
-import javax.inject.Singleton;
 import java.lang.reflect.Field;
 
-@Singleton
-@Implements(ReplayMod.class)
+@AutoService(value = ReplayMod.class, versionSpecific = true)
 public class VersionedReplayMod implements ReplayMod {
 
   @Override
