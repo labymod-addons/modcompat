@@ -1,10 +1,9 @@
 package net.labymod.addons.modcompat.replaymod.listener;
 
-import net.labymod.addons.modcompat.ModCompat;
 import net.labymod.addons.modcompat.ModCompatAddon;
 import net.labymod.addons.modcompat.acessor.ReplayMod;
 import net.labymod.addons.modcompat.acessor.ReplayMod.RecordingControls;
-import net.labymod.addons.modcompat.core.generated.DefaultReferenceStorage;
+import net.labymod.addons.modcompat.replaymod.ReplayModUtil;
 import net.labymod.api.client.component.Component;
 import net.labymod.api.client.gui.screen.activity.Activity;
 import net.labymod.api.client.gui.screen.widget.widgets.DivWidget;
@@ -19,8 +18,7 @@ public class IngameMenuListener {
 
   @Subscribe
   public void onActivityInitialize(ActivityInitializeEvent event) {
-    var references = (DefaultReferenceStorage) ModCompat.instance().references();
-    ReplayMod replayMod = references.getReplayMod();
+    ReplayMod replayMod = ReplayModUtil.replayMod();
     if (replayMod == null) {
       return;
     }
