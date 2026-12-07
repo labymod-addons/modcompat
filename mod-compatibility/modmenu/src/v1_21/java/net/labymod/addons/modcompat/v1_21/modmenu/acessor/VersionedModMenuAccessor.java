@@ -1,15 +1,13 @@
 package net.labymod.addons.modcompat.v1_21.modmenu.acessor;
 
 import com.terraformersmc.modmenu.gui.ModsScreen;
-import javax.inject.Singleton;
 import net.labymod.addons.modcompat.acessor.ModMenuAccessor;
 import net.labymod.api.client.gui.screen.ScreenInstance;
-import net.labymod.api.models.Implements;
+import net.labymod.api.service.annotation.AutoService;
 import net.labymod.v1_21.client.gui.screen.VersionedScreenWrapper;
 import net.minecraft.client.Minecraft;
 
-@Singleton
-@Implements(ModMenuAccessor.class)
+@AutoService(value = ModMenuAccessor.class, versionSpecific = true)
 public class VersionedModMenuAccessor implements ModMenuAccessor {
 
   @Override

@@ -1,8 +1,6 @@
 package net.labymod.addons.modcompat.modmenu.configuration;
 
-import net.labymod.addons.modcompat.ModCompat;
 import net.labymod.addons.modcompat.acessor.ModMenuAccessor;
-import net.labymod.addons.modcompat.core.generated.DefaultReferenceStorage;
 import net.labymod.addons.modcompat.modmenu.launch.ModMenuEntrypoint;
 import net.labymod.api.Laby;
 import net.labymod.api.client.gui.screen.widget.widgets.input.ButtonWidget.ButtonSetting;
@@ -25,9 +23,7 @@ public class ModMenuHookConfiguration extends Config {
     boolean modMenuLoaded =
         fabricLoader != null && fabricLoader.isModLoaded(ModMenuEntrypoint.MOD_ID);
 
-    this.accessor = modMenuLoaded
-        ? ((DefaultReferenceStorage) ModCompat.instance().references()).getModMenuAccessor()
-        : null;
+    this.accessor = modMenuLoaded ? ModMenuEntrypoint.accessor() : null;
   }
 
   @ButtonSetting
