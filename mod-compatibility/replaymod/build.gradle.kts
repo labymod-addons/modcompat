@@ -35,6 +35,7 @@ dependencies {
         this.modrinth("26.1.2", "replaymod", "26.1-2.6.28")
         this.modrinth("26.2", "replaymod", "26.2-2.6.28")
         this.modrinth("26.3", "replaymod", "26.3-2.6.28")
+        // no fabric version of replaymod for 26.4
     }
 }
 

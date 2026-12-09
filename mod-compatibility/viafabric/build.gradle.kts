@@ -24,6 +24,7 @@ dependencies {
         this.modrinth("26.1.2", "viafabric", "0.4.22+188-26.x")
         this.modrinth("26.2", "viafabric", "0.4.22+188-26.x")
         this.modrinth("26.3", "viafabric", "0.4.22+188-26.x")
+        // no fabric version of viafabric for 26.4
     }
 }
 
