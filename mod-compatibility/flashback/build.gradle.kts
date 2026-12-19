@@ -19,6 +19,7 @@ dependencies {
         this.modrinth("26.2", "flashback", "0.41.1")
         this.modrinth("26.3", "flashback", "0.43.6")
         this.modrinth("26.4", "flashback", "0.50.0")
+        // no fabric version of flashback for 26.4.1
     }
 }
 

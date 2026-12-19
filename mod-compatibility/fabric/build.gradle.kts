@@ -42,6 +42,7 @@ dependencies {
         this.modrinth("26.2", "fabric-api", "0.152.1+26.2")
         this.modrinth("26.3", "fabric-api", "0.161.0+26.3")
         this.modrinth("26.4", "fabric-api", "0.169.2+26.4")
+        this.modrinth("26.4.1", "fabric-api", "0.170.0+26.4.1")
     }
 }
 
