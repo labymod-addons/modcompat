@@ -25,6 +25,7 @@ dependencies {
         this.modrinth("26.2", "modmenu", "20.0.0-beta.2")
         this.modrinth("26.3", "modmenu", "21.0.0-beta.1")
         this.modrinth("26.4", "modmenu", "22.0.0-rc.1")
+        this.modrinth("26.4.1", "modmenu", "22.0.0-rc.3")
     }
 }
 
